@@ -19,6 +19,7 @@ export default defineConfig(() => {
 
       allowedHosts: [
         'final-sxck.onrender.com',
+        'balganesh-mandal.onrender.com',
       ],
     },
   };
